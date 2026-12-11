@@ -9,3 +9,6 @@ shop.db-wal
 npm-debug.log*
 
 certificates
+# editor swap files
+*.swp
+*.swo
